@@ -9,7 +9,7 @@
 //1) create a folder --> mkdir folderName
 //2) create a file --> touch fileName or echo>fileName
 
-//3) git init --> create a empt git repository (folder)
+//3) git init --> create a empty git repository (folder)
 //4)add a file in stagging area --> git add fileName
 //5)add all files and folder in stagin area --> git add .
 //6) git status -->shows your which files are in stagged area , which file are to be commited ,which file are untracked
@@ -20,9 +20,12 @@
 
 // upload project online on github using below commands --> 
 // 1) create a account on github
-
 // 2)git config --global user.name "github userName"
 // 3)git config --global user.email "github email"
+// 4) rename your current branch -->git branch -M newName
+// 5)git remote add origin https://github.com/shubhamkumar123456/G4github.git  --> add your local system .git repository to online github
+// 6)git push origin main --> push all your local system code to online connected repository
+//7) show all branches --> git branch
 
-// 4)git remote add origin https://github.com/shubhamkumar123456/G4github.git  --> add your local system .git repository to online github
-// 5)git push origin main --> push all your local system code to online connected repository
+
+
