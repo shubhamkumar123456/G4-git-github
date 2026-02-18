@@ -26,6 +26,8 @@
 // 5)git remote add origin https://github.com/shubhamkumar123456/G4github.git  --> add your local system .git repository to online github
 // 6)git push origin main --> push all your local system code to online connected repository
 //7) show all branches --> git branch
+//8) create a new branch  --> git branch Branchname
+//9) switch a branch --> git checkout branchName
 
 
 
